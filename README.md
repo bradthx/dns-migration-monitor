@@ -42,6 +42,10 @@ No Composer dependencies. No build step.
 
 Three plain-text files drive the tool. Edit them at any time; the watcher and API auto-detect changes.
 
+
+### `dns_provider1_servers.txt`: Old provider nameservers
+### `dns_provider2_servers.txt`: New provider nameservers
+
 Both nameserver files use the same format. Each line starts with a hostname or IP address, with optional IPv4 and/or IPv6 addresses as additional whitespace-separated columns. Lines starting with `#` are treated as comments.
 
 ```
@@ -54,25 +58,6 @@ All of the following are valid:
 ns1.example.com
 ns1.example.com   203.0.113.1
 ns1.example.com   203.0.113.1   2001:db8::1
-198.51.100.10
-```
-
-### `dns_provider1_servers.txt`: Old provider nameservers
-
-One server per line. The hostname is used for all DNS queries.
-
-```
-ns10.example.com    203.0.113.1    2001:db8::1
-ns11.example.com    203.0.113.2    2001:db8::2
-```
-
-### `dns_provider2_servers.txt`: New provider nameservers
-
-Same format. Hostnames, bare IPs, or a mix are all accepted.
-
-```
-ns1.newprovider.com
-ns2.newprovider.com
 198.51.100.10
 ```
 
